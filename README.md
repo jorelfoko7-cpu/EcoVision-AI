@@ -1,2 +1,2 @@
-# EcoVision-AI
-
+# ECO_VISION_AI
+# EcoVision AI – Smart Waste Sorting Assistant  **EcoVision AI** is an intelligent waste recognition and sorting application powered by Artificial Intelligence and Computer Vision.  The system uses a camera to capture waste images and automatically identify different types of waste through a trained deep learning model. It helps users recognize waste categories and promotes proper waste sorting, recycling, and environmental sustainability.  ### Technologies Used - **Python** – Main programming language - **TensorFlow / Keras** – Deep
